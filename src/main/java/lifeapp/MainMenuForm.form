@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="lifeapp.MainMenuForm">
+<grid id="mainGrid" binding="mainPanel" layout-manager="GridLayoutManager" row-count="7" column-count="2" same-size-horizontally="false" same-size-vertically="false" hgap="10" vgap="10"><margin top="20" left="24" bottom="20" right="24"/><constraints><xy x="20" y="20" width="760" height="560"/></constraints><properties/><border type="none"/><children>
+<component id="c1" class="javax.swing.JLabel"><constraints><grid row="0" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="0" anchor="0" fill="0" indent="0" use-parent-layout="false"/></constraints><properties><text value="Life Management System - Main Menu"/></properties></component>
+<component id="c2" class="javax.swing.JLabel" binding="welcomeLabel"><constraints><grid row="1" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="0" anchor="0" fill="0" indent="0" use-parent-layout="false"/></constraints><properties><text value=""/></properties></component>
+<component id="c3" class="javax.swing.JButton" binding="profileButton"><constraints><grid row="2" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="6" anchor="0" fill="1" indent="0" use-parent-layout="false"/></constraints><properties><text value="View Profile"/></properties></component>
+<component id="c4" class="javax.swing.JButton" binding="financeButton"><constraints><grid row="3" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="6" anchor="0" fill="1" indent="0" use-parent-layout="false"/></constraints><properties><text value="Financeapp"/></properties></component>
+<component id="c5" class="javax.swing.JButton" binding="trackersButton"><constraints><grid row="4" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="6" anchor="0" fill="1" indent="0" use-parent-layout="false"/></constraints><properties><text value="My Trackers"/></properties></component>
+<component id="c6" class="javax.swing.JButton" binding="logoutButton"><constraints><grid row="5" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="6" anchor="0" fill="1" indent="0" use-parent-layout="false"/></constraints><properties><text value="Odjava"/></properties></component>
+<vspacer id="c7"><constraints><grid row="6" column="0" row-span="1" col-span="2" vsize-policy="6" hsize-policy="1" anchor="0" fill="2" indent="0" use-parent-layout="false"/></constraints></vspacer>
+</children></grid>
+</form>
