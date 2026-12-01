@@ -45,6 +45,8 @@ public final class Ui {
             button.setBackground(theme.accent);
             button.setForeground(theme.accentText);
             button.setOpaque(true);
+        } else if (c instanceof javax.swing.text.JTextComponent field) {
+            field.setDisabledTextColor(Color.DARK_GRAY); // zaključan unos ostaje čitljiv
         } else if (c instanceof JLabel label) {
             label.setForeground(theme.text);
         } else if (c instanceof JTable table) {
