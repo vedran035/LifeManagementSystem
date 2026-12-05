@@ -34,7 +34,7 @@ public abstract class TrackerModule {
 
     /** Jedan red ASCII grafikona. */
     protected static String bar(String name, double value, double max) {
-        int length = max <= 1 ? 0 : (int) Math.round(30 * value / max);
+        int length = max <= 0 ? 0 : (int) Math.round(30 * value / max);
         return String.format(Locale.US, "%-14.14s |%-30s| %s%n", name, "#".repeat(Math.min(30, length)), number(value));
     }
 
